@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125559344494522368"
+      ],
+      "media_source_tweet_id": [
+        "2125559359061336526"
+      ]
+    },
+    "author_id": "2041223587873312769",
+    "conversation_id": "2125559735755907136",
+    "created_at": "2026-11-25T11:58:26.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T12:58:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125559735755907136"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1714835082807234560",
+          "start": 3,
+          "username": "SumikyouHideru"
+        },
+        {
+          "end": 32,
+          "id": "2041223587873312769",
+          "start": 21,
+          "username": "duorendusk"
+        },
+        {
+          "end": 40,
+          "id": "2032037309219315712",
+          "start": 33,
+          "username": "fcjdfb"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4tyEZa2jlH",
+          "end": 69,
+          "expanded_url": "https://x.com/SumikyouHideru/status/2125559359061336526/photo/1",
+          "media_key": "3_2125559344494522368",
+          "start": 46,
+          "url": "https://t.co/4tyEZa2jlH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125559735755907136",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125559344494522368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125559359061336526",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SumikyouHideru: 和@duorendusk @fcjdfb 面面？！ https://t.co/4tyEZa2jlH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125559344494522368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-A9k2bsAAwUrN.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125559344494522368"
+          ],
+          "media_source_tweet_id": [
+            "2125559359061336526"
+          ]
+        },
+        "author_id": "2041223587873312769",
+        "conversation_id": "2125559735755907136",
+        "created_at": "2026-11-25T11:58:26.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:58:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125559735755907136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1714835082807234560",
+              "start": 3,
+              "username": "SumikyouHideru"
+            },
+            {
+              "end": 32,
+              "id": "2041223587873312769",
+              "start": 21,
+              "username": "duorendusk"
+            },
+            {
+              "end": 40,
+              "id": "2032037309219315712",
+              "start": 33,
+              "username": "fcjdfb"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4tyEZa2jlH",
+              "end": 69,
+              "expanded_url": "https://x.com/SumikyouHideru/status/2125559359061336526/photo/1",
+              "media_key": "3_2125559344494522368",
+              "start": 46,
+              "url": "https://t.co/4tyEZa2jlH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125559735755907136",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125559344494522368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125559359061336526",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SumikyouHideru: 和@duorendusk @fcjdfb 面面？！ https://t.co/4tyEZa2jlH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125559344494522368"
+          ]
+        },
+        "author_id": "1714835082807234560",
+        "conversation_id": "2125559359061336526",
+        "created_at": "2026-11-25T11:56:56.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:56:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125559359061336526"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2041223587873312769",
+              "start": 1,
+              "username": "duorendusk"
+            },
+            {
+              "end": 20,
+              "id": "2032037309219315712",
+              "start": 13,
+              "username": "fcjdfb"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4tyEZa2jlH",
+              "end": 49,
+              "expanded_url": "https://x.com/SumikyouHideru/status/2125559359061336526/photo/1",
+              "media_key": "3_2125559344494522368",
+              "start": 26,
+              "url": "https://t.co/4tyEZa2jlH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125559359061336526",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125559344494522368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "和@duorendusk @fcjdfb 面面？！ https://t.co/4tyEZa2jlH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125559735755907136",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 731,
+          "following_count": 389,
+          "like_count": 527,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1009
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-19T02:45:37.000Z",
+        "description": "丑逼长发顺直男，讨厌男性刻板印象，厌恶雄性第二性征，酷儿（queer），大约90%顺70%直\n🍥 since Jun. 2026\nborn Oct. 2002\nany pronouns are ok\n失业中…",
+        "id": "1714835082807234560",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2125559359061336526",
+        "name": "澄恭",
+        "pinned_tweet_id": "2119114721391755366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1714835082807234560/1782129960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106227500364005376/w-Vpoh6m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 114,
+          "like_count": 169,
+          "listed_count": 1,
+          "media_count": 39,
+          "tweet_count": 680
+        },
+        "url": "",
+        "username": "SumikyouHideru",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2125533034938335568",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 866,
+          "following_count": 52,
+          "like_count": 2128,
+          "listed_count": 0,
+          "media_count": 403,
+          "tweet_count": 3613
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

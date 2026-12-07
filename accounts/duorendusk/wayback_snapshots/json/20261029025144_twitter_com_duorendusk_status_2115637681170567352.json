@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2115014679085142295",
+    "created_at": "2026-10-29T02:51:44.000Z",
+    "display_text_range": [
+      27,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T03:51:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115637681170567352"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1823653604508520449",
+          "start": 0,
+          "username": "BRoscente16182"
+        },
+        {
+          "end": 26,
+          "id": "1887391023976038400",
+          "start": 16,
+          "username": "xiey57828"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115637681170567352",
+    "in_reply_to_user_id": "1823653604508520449",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115631401894842523",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BRoscente16182 @xiey57828 是的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2115014679085142295",
+        "created_at": "2026-10-29T02:51:44.000Z",
+        "display_text_range": [
+          27,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:51:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115637681170567352"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1823653604508520449",
+              "start": 0,
+              "username": "BRoscente16182"
+            },
+            {
+              "end": 26,
+              "id": "1887391023976038400",
+              "start": 16,
+              "username": "xiey57828"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115637681170567352",
+        "in_reply_to_user_id": "1823653604508520449",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115631401894842523",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BRoscente16182 @xiey57828 是的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1823653604508520449",
+        "conversation_id": "2115014679085142295",
+        "created_at": "2026-10-29T02:26:47.000Z",
+        "display_text_range": [
+          23,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:26:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115631401894842523"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1887391023976038400",
+              "start": 0,
+              "username": "xiey57828"
+            },
+            {
+              "end": 22,
+              "id": "2041223587873312769",
+              "start": 11,
+              "username": "duorendusk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115631401894842523",
+        "in_reply_to_user_id": "1887391023976038400",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115072430121369802",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiey57828 @duorendusk 一附院"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115637681170567352",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041225867570057217/wsh03C5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 551,
+          "following_count": 361,
+          "like_count": 397,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 726
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-14T09:31:36.000Z",
+        "description": "友跨/非mtf/生理男/G/非圈/重抑/双相/不传播负能量/不自残不od不自杀",
+        "id": "1823653604508520449",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115631401894842523",
+        "name": "Nescopura",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1823653604508520449/1791195173",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062096200556568576/5KqfqZ0y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 68,
+          "like_count": 1237,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 160
+        },
+        "url": "",
+        "username": "BRoscente16182",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2115589862195905004",
+        "name": "沐桃",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2125,
+          "following_count": 649,
+          "like_count": 20636,
+          "listed_count": 3,
+          "media_count": 440,
+          "tweet_count": 7448
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

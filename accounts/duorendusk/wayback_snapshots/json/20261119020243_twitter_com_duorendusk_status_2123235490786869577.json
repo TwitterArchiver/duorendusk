@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2123188142929064430",
+    "created_at": "2026-11-19T02:02:43.000Z",
+    "display_text_range": [
+      20,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T03:02:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123235490786869577"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2032037309219315712",
+          "start": 0,
+          "username": "fcjdfb"
+        },
+        {
+          "end": 19,
+          "id": "1742850339173281792",
+          "start": 8,
+          "username": "Ganfan_man"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123235490786869577",
+    "in_reply_to_user_id": "2032037309219315712",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123221080022397393",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fcjdfb @Ganfan_man 绷绷"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2123188142929064430",
+        "created_at": "2026-11-19T02:02:43.000Z",
+        "display_text_range": [
+          20,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:02:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123235490786869577"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            },
+            {
+              "end": 19,
+              "id": "1742850339173281792",
+              "start": 8,
+              "username": "Ganfan_man"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123235490786869577",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123221080022397393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb @Ganfan_man 绷绷"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2123188142929064430",
+        "created_at": "2026-11-19T01:05:27.000Z",
+        "display_text_range": [
+          12,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:05:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123221080022397393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1742850339173281792",
+              "start": 0,
+              "username": "Ganfan_man"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123221080022397393",
+        "in_reply_to_user_id": "1742850339173281792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123203207673299147",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ganfan_man 现在还好了\n让她吃了片劳拉\n虽然某人一直说药物没效果）\n经典药物控制来了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123235490786869577",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 657,
+          "following_count": 382,
+          "like_count": 485,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 894
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2123232211990421995",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 849,
+          "following_count": 52,
+          "like_count": 2007,
+          "listed_count": 0,
+          "media_count": 385,
+          "tweet_count": 3447
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-04T10:08:20.000Z",
+        "description": "你应通过阅读我的贴文了解我 而不是通过这里的抽象概述\n\n抽象的语言不足以概括我 我不会预设我的价值 而你眼中的我才具备价值 对你来说\n\n抽象性和符号化意味着一种否定 对我来说是无必要的负担\n\n无意识形态状态是不可能的 但是我已经尽可能不预设意识形态了 虽然这不是一个伦理行为 但我想对笔者和读者都不是坏事",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "gan-fan-man.github.io",
+                "end": 23,
+                "expanded_url": "https://gan-fan-man.github.io/",
+                "start": 0,
+                "url": "https://t.co/FpHAZAm71K"
+              }
+            ]
+          }
+        },
+        "id": "1742850339173281792",
+        "is_identity_verified": false,
+        "location": "Mars",
+        "most_recent_tweet_id": "2123210984332611828",
+        "name": "Ganfan_man",
+        "pinned_tweet_id": "2121043146197115182",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1742850339173281792/1744966411",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1742864938438184960/zvobOKA7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 338,
+          "like_count": 17694,
+          "listed_count": 3,
+          "media_count": 58,
+          "tweet_count": 516
+        },
+        "url": "https://t.co/FpHAZAm71K",
+        "username": "Ganfan_man",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

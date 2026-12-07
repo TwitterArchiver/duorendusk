@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2119223458047696947",
+    "created_at": "2026-11-08T15:09:24.000Z",
+    "display_text_range": [
+      21,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T16:09:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119447200212394344"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1798691696001355776",
+          "start": 0,
+          "username": "ZaoTon618"
+        },
+        {
+          "end": 20,
+          "id": "1754494415152766976",
+          "start": 11,
+          "username": "naginagi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119447200212394344",
+    "in_reply_to_user_id": "1798691696001355776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119229426080833555",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZaoTon618 @naginagi 哪里有？让我玩一下"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2119223458047696947",
+        "created_at": "2026-11-08T15:09:24.000Z",
+        "display_text_range": [
+          21,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T16:09:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119447200212394344"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1798691696001355776",
+              "start": 0,
+              "username": "ZaoTon618"
+            },
+            {
+              "end": 20,
+              "id": "1754494415152766976",
+              "start": 11,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119447200212394344",
+        "in_reply_to_user_id": "1798691696001355776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119229426080833555",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZaoTon618 @naginagi 哪里有？让我玩一下"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1798691696001355776",
+        "conversation_id": "2119223458047696947",
+        "created_at": "2026-11-08T00:44:03.000Z",
+        "display_text_range": [
+          10,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T01:44:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119229426080833555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1754494415152766976",
+              "start": 0,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119229426080833555",
+        "in_reply_to_user_id": "1754494415152766976",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 107,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119229277988327562",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naginagi 那你把名字改成Nagi想玩你jb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119447200212394344",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 581,
+          "following_count": 363,
+          "like_count": 420,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 759
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-06T12:21:58.000Z",
+        "description": "HRT2023.11.21🍥｜小证含糖🍬｜家长不管党🍃｜性格良好✨｜农村小跨妹🌾｜生产日期2009🥳｜账号用于分享日常，给自己留下珍贵的回忆📝｜🉑互fo会查主页｜不发负面内容｜查询跨性别相关资料请前往https://t.co/ybeWXNWPKu",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "2345.lgbt",
+                "end": 123,
+                "expanded_url": "http://2345.lgbt",
+                "start": 100,
+                "url": "https://t.co/ybeWXNWPKu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/Re_ZaoTon",
+                "end": 23,
+                "expanded_url": "https://x.com/Re_ZaoTon",
+                "start": 0,
+                "url": "https://t.co/oxrZvRwCc1"
+              }
+            ]
+          }
+        },
+        "id": "1798691696001355776",
+        "is_identity_verified": false,
+        "location": "梦",
+        "most_recent_tweet_id": "2119316793521045588",
+        "name": "枣桐酱🍥",
+        "pinned_tweet_id": "2118939384636723246",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1798691696001355776/1770716250",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028067645820731392/q0yN4w7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1859,
+          "following_count": 907,
+          "like_count": 32988,
+          "listed_count": 1,
+          "media_count": 175,
+          "tweet_count": 1855
+        },
+        "url": "https://t.co/oxrZvRwCc1",
+        "username": "ZaoTon618",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "“只剩最后一次？”\n“是。”\n“你刚才说过，理论上可以无限重复。”\n“理论上。”\n“实际呢？”\n“锚已经开始失效。每一次回退，都会在因果结构里留下微小的误差。”\n“误差会累积？”\n“是。”\n“超过极限会怎样？”",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhT3S6"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "青岛➡️（淮安）➡️南京➡️上海",
+        "most_recent_tweet_id": "2119441249598062905",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2116896686756773943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1782808002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106056396168957953/83QyVMpx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6347,
+          "following_count": 2268,
+          "like_count": 35277,
+          "listed_count": 9,
+          "media_count": 3333,
+          "tweet_count": 30749
+        },
+        "url": "https://t.co/nRq8LhT3S6",
+        "username": "naginagi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

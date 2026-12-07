@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2122553673847054731",
+    "created_at": "2026-11-17T09:14:03.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T10:14:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122619264805081144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2108128052219879424",
+          "start": 0,
+          "username": "FriedrichMorris"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122619264805081144",
+    "in_reply_to_user_id": "2108128052219879424",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122618147366895985",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FriedrichMorris 我就这样子"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2122553673847054731",
+        "created_at": "2026-11-17T09:14:03.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:14:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122619264805081144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2108128052219879424",
+              "start": 0,
+              "username": "FriedrichMorris"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122619264805081144",
+        "in_reply_to_user_id": "2108128052219879424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122618147366895985",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FriedrichMorris 我就这样子"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108128052219879424",
+        "conversation_id": "2122553673847054731",
+        "created_at": "2026-11-17T09:09:37.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:09:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122618147366895985"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2041223587873312769",
+              "start": 0,
+              "username": "duorendusk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122618147366895985",
+        "in_reply_to_user_id": "2041223587873312769",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122553673847054731",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@duorendusk 哇🎊这说的简直就是我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122619264805081144",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 646,
+          "following_count": 378,
+          "like_count": 469,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 852
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T09:35:28.000Z",
+        "description": "2005.2.【？】来到🌍|170，50｜INTP｜水瓶座♒️\n信仰✝️\n喜欢长卷发｜保守又开放｜疑似双相｜常被陌生人当成女孩子｜梦想是当妈妈💕❤️🥰\n泛性恋｜有对象｜Gay｜喜欢可爱的｜不吃药｜没有钱\n自学心理咨询｜擅做简单中餐｜曾是文科天才\n长期不上线系遇到不可抗力或技术问题\n禁止高危话题\n感谢陪伴，感谢投喂",
+        "id": "2108128052219879424",
+        "is_identity_verified": false,
+        "location": "Icarus Space Carrier",
+        "most_recent_tweet_id": "2122618147366895985",
+        "name": "スズラン",
+        "pinned_tweet_id": "2122591914142912855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108128052219879424/1794879657",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122494511469498368/zAvcEQ6H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 46,
+          "like_count": 171,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 40
+        },
+        "url": "",
+        "username": "FriedrichMorris",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2117645829003673687",
+    "created_at": "2026-11-08T04:08:07.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T05:08:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119280782929973289"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1506577819886784514",
+          "start": 0,
+          "username": "LuLuLuShShSh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119280782929973289",
+    "in_reply_to_user_id": "1506577819886784514",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119117970849091888",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LuLuLuShShSh 不知道呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2117645829003673687",
+        "created_at": "2026-11-08T04:08:07.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T05:08:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119280782929973289"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1506577819886784514",
+              "start": 0,
+              "username": "LuLuLuShShSh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119280782929973289",
+        "in_reply_to_user_id": "1506577819886784514",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119117970849091888",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LuLuLuShShSh 不知道呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1506577819886784514",
+        "conversation_id": "2117645829003673687",
+        "created_at": "2026-11-07T17:21:10.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:21:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119117970849091888"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2041223587873312769",
+              "start": 0,
+              "username": "duorendusk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119117970849091888",
+        "in_reply_to_user_id": "2041223587873312769",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119112155052306809",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@duorendusk 那是天生骨盆比较宽吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119280782929973289",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 581,
+          "following_count": 364,
+          "like_count": 414,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 757
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-23T10:25:43.000Z",
+        "description": "2000生雄性哥布林，LGBTQ友好……本该是这样的。\n无证HRT启动：2026.07，已满26周岁的大龄家暴天残党mtf。\n可能已经抑郁了，但没去诊断；期待世界的回响，请以一场意外的形式使我安眠。\n目前还在玩的游戏：明日方舟，赛马娘，雀魂，fgo（b服）。\n\n游戏剧情可以跳过，人生……能跳过吗？",
+        "id": "1506577819886784514",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119157374493876509",
+        "name": "LuLuLu🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1506577819886784514/1765653798",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999923087735951362/3uNl04jp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 910,
+          "following_count": 996,
+          "like_count": 21,
+          "listed_count": 1,
+          "media_count": 8,
+          "tweet_count": 668
+        },
+        "url": "",
+        "username": "LuLuLuShShSh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2125953346318328272",
+    "created_at": "2026-11-27T09:51:06.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:51:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126252465284903335"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1822213745176932352",
+          "start": 0,
+          "username": "bai_and_zybc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126252465284903335",
+    "in_reply_to_user_id": "1822213745176932352",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126235895942783092",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bai_and_zybc 不可以！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2125953346318328272",
+        "created_at": "2026-11-27T09:51:06.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:51:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126252465284903335"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1822213745176932352",
+              "start": 0,
+              "username": "bai_and_zybc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126252465284903335",
+        "in_reply_to_user_id": "1822213745176932352",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126235895942783092",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bai_and_zybc 不可以！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1822213745176932352",
+        "conversation_id": "2125953346318328272",
+        "created_at": "2026-11-27T08:45:15.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:45:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126235895942783092"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2041223587873312769",
+              "start": 0,
+              "username": "duorendusk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126235895942783092",
+        "in_reply_to_user_id": "2041223587873312769",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125953346318328272",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@duorendusk 都吃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者/INTP/ 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126252465284903335",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 767,
+          "following_count": 394,
+          "like_count": 544,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1060
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-10T10:09:55.000Z",
+        "description": "/神的出厂日期0708\n/175/不告诉你~\n/MTX？：小证含糖🍥，ISFP，抽象&忧郁，病娇\n/喜欢听歌，骑山地车，打羽毛球，偶尔玩玩蝴蝶刀...游戏全精通...\n/欢迎同类互fo喵~~\n/家长党&天赋党\n/前辈@DXM8964LXM\n/姐姐@ye_and_yae",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 119,
+                "start": 108,
+                "username": "DXM8964LXM"
+              },
+              {
+                "end": 134,
+                "start": 123,
+                "username": "ye_and_yae"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/bai_and_zybc/b…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/bai_and_zybc/bit",
+                "start": 0,
+                "url": "https://t.co/NKSDu3EL8q"
+              }
+            ]
+          }
+        },
+        "id": "1822213745176932352",
+        "is_identity_verified": false,
+        "location": "小白的提问箱→",
+        "most_recent_tweet_id": "2126247989039763758",
+        "name": "樟羽木白_zybc",
+        "pinned_tweet_id": "2118883267076305407",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1822213745176932352/1795348978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124511925715578880/IhS2p72y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1304,
+          "following_count": 708,
+          "like_count": 12345,
+          "listed_count": 3,
+          "media_count": 330,
+          "tweet_count": 1769
+        },
+        "url": "https://t.co/NKSDu3EL8q",
+        "username": "bai_and_zybc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

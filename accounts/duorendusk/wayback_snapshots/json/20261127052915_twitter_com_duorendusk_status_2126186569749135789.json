@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2124845191869903325",
+    "created_at": "2026-11-27T05:29:15.000Z",
+    "display_text_range": [
+      20,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T06:29:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126186569749135789"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2124046681792790528",
+          "start": 0,
+          "username": "xYIiHeZ"
+        },
+        {
+          "end": 19,
+          "id": "2074824767060733953",
+          "start": 9,
+          "username": "OhAlkaQAQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126186569749135789",
+    "in_reply_to_user_id": "2124046681792790528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125996131478081670",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xYIiHeZ @OhAlkaQAQ 二点几的邀请码吗，我倒有一个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2124845191869903325",
+        "created_at": "2026-11-27T05:29:15.000Z",
+        "display_text_range": [
+          20,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T06:29:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126186569749135789"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2124046681792790528",
+              "start": 0,
+              "username": "xYIiHeZ"
+            },
+            {
+              "end": 19,
+              "id": "2074824767060733953",
+              "start": 9,
+              "username": "OhAlkaQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126186569749135789",
+        "in_reply_to_user_id": "2124046681792790528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125996131478081670",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xYIiHeZ @OhAlkaQAQ 二点几的邀请码吗，我倒有一个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124046681792790528",
+        "conversation_id": "2124845191869903325",
+        "created_at": "2026-11-26T16:52:31.000Z",
+        "display_text_range": [
+          11,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:52:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125996131478081670"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2074824767060733953",
+              "start": 0,
+              "username": "OhAlkaQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125996131478081670",
+        "in_reply_to_user_id": "2124046681792790528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124850582494359957",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OhAlkaQAQ 好想磕pr谁能给我个邀请码呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126186569749135789",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 760,
+          "following_count": 395,
+          "like_count": 537,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1045
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-21T07:54:36.000Z",
+        "description": "MTF/一个无聊的07后＆无证含糖.\n177 | 60，私信我都会回（好想找对象！）\n本人是个笨蛋啦，互fo同类\n有人鸟我就很开心，喵～\n怎么才能交到很多好朋友呢\n想吃好多好多的糖（生活费又见底了，不要啊）",
+        "id": "2124046681792790528",
+        "is_identity_verified": false,
+        "location": "The People‘s Republic of China",
+        "most_recent_tweet_id": "2126156514847293628",
+        "name": "L仪纥璃🍥",
+        "pinned_tweet_id": "2126009603024679179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124046681792790528/1795390476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124418414395699200/DdX81InS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 27,
+          "like_count": 126,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 193
+        },
+        "url": "",
+        "username": "xYIiHeZ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-08T11:56:55.000Z",
+        "description": "不割手/不再od/不见证\n07年 ISFJ 5w4 MTF  MTX？ 暂无证 🍥2026,6,29  身高166,体重60kg\n重焦重郁\n什么都会点的技术宅\n主要分享日常什么的\n意识流发推梦到什么发什么\n回所有欢迎互fo\n现实中好朋友@acnekot非线下@tkzciobea0最好的姐姐@WhenDreamEnds",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 118,
+                "username": "acnekot"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "tkzciobea0"
+              },
+              {
+                "end": 159,
+                "start": 145,
+                "username": "WhenDreamEnds"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "engrave.xin",
+                "end": 23,
+                "expanded_url": "http://engrave.xin",
+                "start": 0,
+                "url": "https://t.co/72mDRYELI2"
+              }
+            ]
+          }
+        },
+        "id": "2074824767060733953",
+        "is_identity_verified": false,
+        "location": "CN_广东梅州_喜欢到处窜_出现在了你的时间线",
+        "most_recent_tweet_id": "2126169195327221838",
+        "name": "氢氧根OhhAlka🍥🏳‍⚧",
+        "pinned_tweet_id": "2118594173750374767",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074824767060733953/1793626601",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104229888165298176/OveLvVE0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1123,
+          "following_count": 1137,
+          "like_count": 80,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 325
+        },
+        "url": "https://t.co/72mDRYELI2",
+        "username": "OhAlkaQAQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

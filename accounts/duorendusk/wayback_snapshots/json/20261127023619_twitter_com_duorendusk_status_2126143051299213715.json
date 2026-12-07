@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2126005798790987791",
+    "created_at": "2026-11-27T02:36:19.000Z",
+    "display_text_range": [
+      16,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T03:36:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126143051299213715"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1714835082807234560",
+          "start": 0,
+          "username": "SumikyouHideru"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126143051299213715",
+    "in_reply_to_user_id": "1714835082807234560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126005798790987791",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SumikyouHideru 很正常，阿斯伯格是这样的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 534,
+        "media_key": "3_2126005793296355328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEXAUPaEAAyHyF.jpg",
+        "width": 534
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2126005798790987791",
+        "created_at": "2026-11-27T02:36:19.000Z",
+        "display_text_range": [
+          16,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:36:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126143051299213715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1714835082807234560",
+              "start": 0,
+              "username": "SumikyouHideru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126143051299213715",
+        "in_reply_to_user_id": "1714835082807234560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126005798790987791",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SumikyouHideru 很正常，阿斯伯格是这样的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126005793296355328"
+          ]
+        },
+        "author_id": "1714835082807234560",
+        "conversation_id": "2126005798790987791",
+        "created_at": "2026-11-26T17:30:56.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:30:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126005798790987791"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pILXduwlKk",
+              "end": 69,
+              "expanded_url": "https://x.com/SumikyouHideru/status/2126005798790987791/photo/1",
+              "media_key": "3_2126005793296355328",
+              "start": 46,
+              "url": "https://t.co/pILXduwlKk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126005798790987791",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126005793296355328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 333,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "傻逼神经非典型，跟我躺一张床上突然说其实他不能从和我的任何亲密行为中获得快感，好几把难过啊 https://t.co/pILXduwlKk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126143051299213715",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 759,
+          "following_count": 395,
+          "like_count": 536,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1038
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-19T02:45:37.000Z",
+        "description": "丑逼长发顺直男，讨厌男性刻板印象，厌恶雄性第二性征，酷儿（queer），大约90%顺70%直\n🍥 since Jun. 2026\nborn Oct. 2002\nany pronouns are ok\n失业中…来找我玩……",
+        "id": "1714835082807234560",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2126009435478966616",
+        "name": "澄恭",
+        "pinned_tweet_id": "2119114721391755366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1714835082807234560/1782129960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106227500364005376/w-Vpoh6m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 114,
+          "like_count": 169,
+          "listed_count": 1,
+          "media_count": 40,
+          "tweet_count": 686
+        },
+        "url": "",
+        "username": "SumikyouHideru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

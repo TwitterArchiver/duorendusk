@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2123672925089976741",
+    "created_at": "2026-11-20T09:55:08.000Z",
+    "display_text_range": [
+      25,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T10:55:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123716767818162663"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1959893383633358848",
+          "start": 0,
+          "username": "Cbscfe"
+        },
+        {
+          "end": 24,
+          "id": "2088206153469861888",
+          "start": 8,
+          "username": "livefoDeath4444"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123716767818162663",
+    "in_reply_to_user_id": "1959893383633358848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123716001066000784",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cbscfe @livefoDeath4444 盲猜是西方树叶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2123672925089976741",
+        "created_at": "2026-11-20T09:55:08.000Z",
+        "display_text_range": [
+          25,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T10:55:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123716767818162663"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1959893383633358848",
+              "start": 0,
+              "username": "Cbscfe"
+            },
+            {
+              "end": 24,
+              "id": "2088206153469861888",
+              "start": 8,
+              "username": "livefoDeath4444"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123716767818162663",
+        "in_reply_to_user_id": "1959893383633358848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123716001066000784",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cbscfe @livefoDeath4444 盲猜是西方树叶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1959893383633358848",
+        "conversation_id": "2123672925089976741",
+        "created_at": "2026-11-20T09:52:06.000Z",
+        "display_text_range": [
+          29,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T10:52:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123716001066000784"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2088206153469861888",
+              "start": 0,
+              "username": "livefoDeath4444"
+            },
+            {
+              "end": 28,
+              "id": "2041223587873312769",
+              "start": 17,
+              "username": "duorendusk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123716001066000784",
+        "in_reply_to_user_id": "2088206153469861888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123697217018188217",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@livefoDeath4444 @duorendusk H是什么"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123716767818162663",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 670,
+          "following_count": 384,
+          "like_count": 498,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 943
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-25T08:19:40.000Z",
+        "description": "马斯克我错了，让把我账号改成恐龙吧\n---\nCbscfe？\nRe啊。。。见到别人的样子总是让我想起你\n\nMinecraft\"指令师\" 不会多少就是\n冷知识 头像颜色有#CB5CFE\n---\n死鱼被水推着游\n\n(sync)\n---\n坟贴全是黑历史",
+        "id": "1959893383633358848",
+        "is_identity_verified": false,
+        "location": "minecraft:the_end",
+        "most_recent_tweet_id": "2123716001066000784",
+        "name": "Cbscfe",
+        "pinned_tweet_id": "1983726692716966013",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1959893383633358848/1786816926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980093920013918208/69qMwGpP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1022,
+          "following_count": 1079,
+          "like_count": 31882,
+          "listed_count": 4,
+          "media_count": 340,
+          "tweet_count": 11399
+        },
+        "url": "",
+        "username": "Cbscfe",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-14T10:10:54.000Z",
+        "description": "教授@Jiankui_He  Affordable gene therapy.\n友跨顺男 未婚不透 可以打死我\n久治长安 断糖一年八个月多\nIcan drink nitric acid cause,it won't hurt me. //我仍舊希望可以像曾經一樣温暖大家// 以后不再吃糖 希望下一生可以做女孩子",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 2,
+                "username": "Jiankui_He"
+              }
+            ]
+          }
+        },
+        "id": "2088206153469861888",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2123702229056319591",
+        "name": "livefoDeathII 基因工程造福生物",
+        "pinned_tweet_id": "2117673555693593008",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088206153469861888/1788583116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096095628564807680/NaKIAFxq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68,
+          "following_count": 196,
+          "like_count": 472,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 350
+        },
+        "url": "",
+        "username": "livefoDeath4444",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

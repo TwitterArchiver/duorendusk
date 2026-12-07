@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2121943098343526712",
+    "created_at": "2026-11-27T06:17:44.000Z",
+    "display_text_range": [
+      13,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T07:17:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126198771516403968"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1770097262368346112",
+          "start": 0,
+          "username": "zheng_chan_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126198771516403968",
+    "in_reply_to_user_id": "1770097262368346112",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121943098343526712",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zheng_chan_ 就是甜的呀，好吃的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2121943098343526712",
+        "created_at": "2026-11-27T06:17:44.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:17:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126198771516403968"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1770097262368346112",
+              "start": 0,
+              "username": "zheng_chan_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126198771516403968",
+        "in_reply_to_user_id": "1770097262368346112",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121943098343526712",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zheng_chan_ 就是甜的呀，好吃的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1770097262368346112",
+        "conversation_id": "2121943098343526712",
+        "created_at": "2026-11-15T12:27:13.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:27:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121943098343526712"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zheng_chan_/st…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/zheng_chan_/status/2121915622909239297",
+              "start": 49,
+              "url": "https://t.co/DX2paRumB8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121943098343526712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2303,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121915622909239297",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "到底是谁说这东西是甜的 我含在舌头底下一直到彻底化掉了都吃出来甜 🧐 不会是盗版的吧 我京东买的 https://t.co/DX2paRumB8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者/INTP/ 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126198771516403968",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 761,
+          "following_count": 395,
+          "like_count": 538,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1049
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-19T14:38:07.000Z",
+        "description": "hrt 2026.11.14",
+        "id": "1770097262368346112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126198009864368142",
+        "name": "🌌 征酱 （404 Not Found）⭐️",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052720385611935744/-RKAUZyN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 238,
+          "like_count": 1312,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 495
+        },
+        "url": "",
+        "username": "zheng_chan_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

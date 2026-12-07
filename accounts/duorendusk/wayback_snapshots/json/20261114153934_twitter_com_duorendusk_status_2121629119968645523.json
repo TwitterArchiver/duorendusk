@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2121481890947617066",
+    "created_at": "2026-11-14T15:39:34.000Z",
+    "display_text_range": [
+      26,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T16:39:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121629119968645523"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2095534752736628736",
+          "start": 0,
+          "username": "lazy_littleCat"
+        },
+        {
+          "end": 25,
+          "id": "1754494415152766976",
+          "start": 16,
+          "username": "naginagi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121629119968645523",
+    "in_reply_to_user_id": "2095534752736628736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121623583558631632",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lazy_littleCat @naginagi 没一起住过 到是约过几次出来逛街 这种人大多是口嗨实际上没胆的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2121481890947617066",
+        "created_at": "2026-11-14T15:39:34.000Z",
+        "display_text_range": [
+          26,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:39:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121629119968645523"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2095534752736628736",
+              "start": 0,
+              "username": "lazy_littleCat"
+            },
+            {
+              "end": 25,
+              "id": "1754494415152766976",
+              "start": 16,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121629119968645523",
+        "in_reply_to_user_id": "2095534752736628736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121623583558631632",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lazy_littleCat @naginagi 没一起住过 到是约过几次出来逛街 这种人大多是口嗨实际上没胆的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2095534752736628736",
+        "conversation_id": "2121481890947617066",
+        "created_at": "2026-11-14T15:17:34.000Z",
+        "display_text_range": [
+          22,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:17:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121623583558631632"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2041223587873312769",
+              "start": 0,
+              "username": "duorendusk"
+            },
+            {
+              "end": 21,
+              "id": "1754494415152766976",
+              "start": 12,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121623583558631632",
+        "in_reply_to_user_id": "2041223587873312769",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121623114656440434",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@duorendusk @naginagi 感觉会摸来摸去（✖️）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121629119968645523",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 582,
+          "following_count": 366,
+          "like_count": 440,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 772
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-03T15:33:28.000Z",
+        "description": "Hello! \na lazy cat with no desire to idle\nmaybe武汉大学(WHU) College of Chemistry\nstudent | Phigros | Minecraft | light music\nNO discussion of MtF\nsqrt(-1) love u!!",
+        "id": "2095534752736628736",
+        "is_identity_verified": false,
+        "location": "The Abode of Ruts and Wind",
+        "most_recent_tweet_id": "2121628933678567734",
+        "name": "lazycat",
+        "pinned_tweet_id": "2120392194117042533",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095534752736628736/1788452138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120919082660929536/3FsuUm2E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 84,
+          "like_count": 1178,
+          "listed_count": 0,
+          "media_count": 83,
+          "tweet_count": 878
+        },
+        "url": "",
+        "username": "lazy_littleCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "“只剩最后一次？”\n“是。”\n“你刚才说过，理论上可以无限重复。”\n“理论上。”\n“实际呢？”\n“锚已经开始失效。每一次回退，都会在因果结构里留下微小的误差。”\n“误差会累积？”\n“是。”\n“超过极限会怎样？”",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhT3S6"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "青岛➡️（淮安）➡️南京➡️上海",
+        "most_recent_tweet_id": "2121620951687438586",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2116896686756773943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1782808002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106056396168957953/83QyVMpx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6370,
+          "following_count": 2266,
+          "like_count": 35527,
+          "listed_count": 10,
+          "media_count": 3355,
+          "tweet_count": 30939
+        },
+        "url": "https://t.co/nRq8LhT3S6",
+        "username": "naginagi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

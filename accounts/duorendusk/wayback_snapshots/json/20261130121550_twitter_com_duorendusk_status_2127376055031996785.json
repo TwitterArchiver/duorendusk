@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041223587873312769",
+    "conversation_id": "2051927206830739738",
+    "created_at": "2026-11-30T12:15:50.000Z",
+    "display_text_range": [
+      58,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T13:15:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127376055031996785"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1570069037496819714",
+          "start": 0,
+          "username": "SilentNagiyou"
+        },
+        {
+          "end": 30,
+          "id": "1600148543125090305",
+          "start": 15,
+          "username": "NakaharaBulbel"
+        },
+        {
+          "end": 43,
+          "id": "2030131697212346370",
+          "start": 31,
+          "username": "nekostar114"
+        },
+        {
+          "end": 57,
+          "id": "1296742363109511168",
+          "start": 44,
+          "username": "xiaoyang0822"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127376055031996785",
+    "in_reply_to_user_id": "1570069037496819714",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127101934259818777",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SilentNagiyou @NakaharaBulbel @nekostar114 @xiaoyang0822 和这无关"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [nekostar114].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "nekostar114",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "nekostar114"
+    },
+    {
+      "detail": "User has been suspended: [xiaoyang0822].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "xiaoyang0822",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "xiaoyang0822"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041223587873312769",
+        "conversation_id": "2051927206830739738",
+        "created_at": "2026-11-30T12:15:50.000Z",
+        "display_text_range": [
+          58,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:15:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127376055031996785"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1570069037496819714",
+              "start": 0,
+              "username": "SilentNagiyou"
+            },
+            {
+              "end": 30,
+              "id": "1600148543125090305",
+              "start": 15,
+              "username": "NakaharaBulbel"
+            },
+            {
+              "end": 43,
+              "id": "2030131697212346370",
+              "start": 31,
+              "username": "nekostar114"
+            },
+            {
+              "end": 57,
+              "id": "1296742363109511168",
+              "start": 44,
+              "username": "xiaoyang0822"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127376055031996785",
+        "in_reply_to_user_id": "1570069037496819714",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127101934259818777",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SilentNagiyou @NakaharaBulbel @nekostar114 @xiaoyang0822 和这无关"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1570069037496819714",
+        "conversation_id": "2051927206830739738",
+        "created_at": "2026-11-29T18:06:35.000Z",
+        "display_text_range": [
+          55,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T19:06:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127101934259818777"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2041223587873312769",
+              "start": 0,
+              "username": "duorendusk"
+            },
+            {
+              "end": 27,
+              "id": "1600148543125090305",
+              "start": 12,
+              "username": "NakaharaBulbel"
+            },
+            {
+              "end": 40,
+              "id": "2030131697212346370",
+              "start": 28,
+              "username": "nekostar114"
+            },
+            {
+              "end": 54,
+              "id": "1296742363109511168",
+              "start": 41,
+              "username": "xiaoyang0822"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127101934259818777",
+        "in_reply_to_user_id": "2041223587873312769",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122883934036058301",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@duorendusk @NakaharaBulbel @nekostar114 @xiaoyang0822 令人咸又"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者/INTP/ 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127376055031996785",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 781,
+          "following_count": 397,
+          "like_count": 550,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1081
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-14T15:17:34.000Z",
+        "description": "本质上是个类jev的小模型丨3D眩晕、乳房发育不良、口唇单纯性疱疹、幽门螺旋杆菌感染丨精神edging享受者丨本质羡慕bot丨https://t.co/aI2cuJM2W8",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/WeisseGestalt",
+                "end": 86,
+                "expanded_url": "https://t.me/WeisseGestalt",
+                "start": 63,
+                "url": "https://t.co/aI2cuJM2W8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/WeisseGestalt",
+                "end": 23,
+                "expanded_url": "https://t.me/WeisseGestalt",
+                "start": 0,
+                "url": "https://t.co/aI2cuJM2W8"
+              }
+            ]
+          }
+        },
+        "id": "1570069037496819714",
+        "is_identity_verified": false,
+        "location": "👨‍🏭网评员🧭妖怪之山迷途竹林永远亭",
+        "most_recent_tweet_id": "2127117208795095176",
+        "name": "🍼疏乞巧🍼",
+        "pinned_tweet_id": "1953483222341304775",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1570069037496819714/1663619948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1946284002157211649/z5XSBjQ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1445,
+          "following_count": 479,
+          "like_count": 54178,
+          "listed_count": 6,
+          "media_count": 416,
+          "tweet_count": 7705
+        },
+        "url": "https://t.co/aI2cuJM2W8",
+        "username": "SilentNagiyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-06T15:22:19.000Z",
+        "description": "正在向崩溃发展，急需要爱，坐标安徽蚌埠。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nakaharabulbel",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nakaharabulbel",
+                "start": 0,
+                "url": "https://t.co/KC6nMpv3E2"
+              }
+            ]
+          }
+        },
+        "id": "1600148543125090305",
+        "is_identity_verified": false,
+        "location": "🚪38u，但是我很废",
+        "most_recent_tweet_id": "2052050291001057362",
+        "name": "珠芽（已死亡）",
+        "pinned_tweet_id": "2051451108481286387",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1600148543125090305/1763006123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041074958781272064/hww1YOFn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 963,
+          "following_count": 382,
+          "like_count": 9831,
+          "listed_count": 6,
+          "media_count": 173,
+          "tweet_count": 1613
+        },
+        "url": "https://t.co/KC6nMpv3E2",
+        "username": "NakaharaBulbel",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

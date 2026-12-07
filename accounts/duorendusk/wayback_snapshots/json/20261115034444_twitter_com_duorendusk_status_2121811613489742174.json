@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121811599220715520"
+      ]
+    },
+    "author_id": "2041223587873312769",
+    "conversation_id": "2121811613489742174",
+    "created_at": "2026-11-15T03:44:44.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T04:44:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121811613489742174"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/UPEFGKeZtD",
+          "end": 73,
+          "expanded_url": "https://x.com/duorendusk/status/2121811613489742174/photo/1",
+          "media_key": "3_2121811599220715520",
+          "start": 50,
+          "url": "https://t.co/UPEFGKeZtD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121811613489742174",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121811599220715520"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "带朋友开雌二醇，以假换真成功，拿到合法小证，正规处方单，医院开药记录\n依旧什么检查也没做，开药走人 https://t.co/UPEFGKeZtD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3024,
+        "media_key": "3_2121811599220715520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIwaFvasAAOEkY.jpg",
+        "width": 4032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121811599220715520"
+          ]
+        },
+        "author_id": "2041223587873312769",
+        "conversation_id": "2121811613489742174",
+        "created_at": "2026-11-15T03:44:44.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T04:44:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121811613489742174"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UPEFGKeZtD",
+              "end": 73,
+              "expanded_url": "https://x.com/duorendusk/status/2121811613489742174/photo/1",
+              "media_key": "3_2121811599220715520",
+              "start": 50,
+              "url": "https://t.co/UPEFGKeZtD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121811613489742174",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121811599220715520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "带朋友开雌二醇，以假换真成功，拿到合法小证，正规处方单，医院开药记录\n依旧什么检查也没做，开药走人 https://t.co/UPEFGKeZtD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121811613489742174",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116222282523897856/dfNntxnp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 369,
+          "like_count": 443,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 791
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
